@@ -1,2 +1,4 @@
 Git Practice
-gitme practicee 
+<<<<<<< HEAD
+gitme pram
+ conflict
